@@ -1,6 +1,6 @@
 # OOP Practice
 
-Five short TypeScript labs that build intuition for classes, construction rules, and small object collaborations. Domain: a neighborhood library.
+TypeScript labs for a neighborhood library: classes and construction (days 1–5), then encapsulation, invariants, abstraction, and mutability (days 6–10).
 
 ## Language choice
 
@@ -12,6 +12,7 @@ It has classes, constructors, private fields, and static factories, so the OOP v
 
 ```bash
 npm install
+npm test           # Day 7 and Day 10 invariant tests
 npm start          # all days
-npm run day1       # one day at a time (day1 … day5)
+npm run day1       # one day at a time (day1 … day10)
 ```

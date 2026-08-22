@@ -5,11 +5,17 @@
   "scripts": {
     "start": "tsx src/index.ts",
     "typecheck": "tsc --noEmit",
+    "test": "tsx --test src/day07-invariants.test.ts src/day10-hardened-domain.test.ts",
     "day1": "tsx src/index.ts 1",
     "day2": "tsx src/index.ts 2",
     "day3": "tsx src/index.ts 3",
     "day4": "tsx src/index.ts 4",
-    "day5": "tsx src/index.ts 5"
+    "day5": "tsx src/index.ts 5",
+    "day6": "tsx src/index.ts 6",
+    "day7": "tsx src/index.ts 7",
+    "day8": "tsx src/index.ts 8",
+    "day9": "tsx src/index.ts 9",
+    "day10": "tsx src/index.ts 10"
   },
   "devDependencies": {
     "@types/node": "^26.2.0",
